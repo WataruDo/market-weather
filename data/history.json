@@ -1496,5 +1496,23 @@
       "storm": 0,
       "unknown": 6
     }
+  },
+  {
+    "at": "2026-12-04T11:35:37.414986+00:00",
+    "kind": "自動更新",
+    "changes": [],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 0,
+      "partly": 2,
+      "neutral": 15,
+      "rainy": 0,
+      "storm": 0,
+      "unknown": 6
+    }
   }
 ]

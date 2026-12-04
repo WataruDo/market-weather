@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "demo": false,
-  "generatedAt": "2026-12-04T04:26:35.729365+00:00",
+  "generatedAt": "2026-12-04T11:35:37.414986+00:00",
   "marketSession": "通常市場日足／ファンド基準価額は未接続",
   "source": "Yahoo Finance（非公式の日次データ）",
   "note": "ChatGPT配信とは別の自動テクニカル分類。時間外・PTS・決算分析・投信分配込み総収益は含まれません。",
@@ -292,16 +292,16 @@
     },
     "1306": {
       "signal": "neutral",
-      "price": 413.8,
-      "changePct": -1.1939,
+      "price": 411.2,
+      "changePct": -1.8147,
       "day": "2026-12-04",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/1306.T/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -0.4%・ベンチマーク差 +0.0pt",
-        "終値は20日線の上、出来高倍率 0.46倍"
+        "20営業日騰落 -1.1%・ベンチマーク差 +0.0pt",
+        "終値は20日線の上、出来高倍率 0.73倍"
       ],
       "history": [
         431.5,
@@ -348,31 +348,31 @@
         411.0,
         411.9,
         418.8,
-        413.8
+        411.2
       ],
       "indicators": {
-        "sma5": 412.68,
-        "sma20": 405.03,
-        "sma50": 417.426,
+        "sma5": 412.16,
+        "sma20": 404.9,
+        "sma50": 417.374,
         "rs20": 0.0,
-        "return20": -0.4331,
-        "volumeRatio": 0.4605,
-        "volatility": 35.7132
+        "return20": -1.0587,
+        "volumeRatio": 0.733,
+        "volatility": 36.0555
       },
       "confidence": "medium"
     },
     "1321": {
       "signal": "neutral",
-      "price": 628.2,
-      "changePct": -2.0885,
+      "price": 623.9,
+      "changePct": -2.7587,
       "day": "2026-12-04",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/1321.T/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -1.1%・ベンチマーク差 -0.7pt",
-        "終値は20日線の上、出来高倍率 1.11倍"
+        "20営業日騰落 -1.8%・ベンチマーク差 -0.7pt",
+        "終値は20日線の上、出来高倍率 1.48倍"
       ],
       "history": [
         696.2,
@@ -419,16 +419,16 @@
         628.3,
         632.1,
         641.6,
-        628.2
+        623.9
       ],
       "indicators": {
-        "sma5": 630.98,
-        "sma20": 619.175,
-        "sma50": 628.6666,
-        "rs20": -0.6533,
-        "return20": -1.0864,
-        "volumeRatio": 1.111,
-        "volatility": 37.6393
+        "sma5": 630.12,
+        "sma20": 618.96,
+        "sma50": 628.5806,
+        "rs20": -0.7048,
+        "return20": -1.7635,
+        "volumeRatio": 1.4778,
+        "volatility": 38.1971
       },
       "confidence": "medium"
     },
@@ -1412,7 +1412,7 @@
   },
   "macro": {
     "USDJPY": {
-      "value": 160.871,
+      "value": 161.094,
       "day": "2026-12-04",
       "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
       "quality": "参考日次データ（リアルタイムではありません）"
@@ -1424,8 +1424,8 @@
       "quality": "参考日次データ（リアルタイムではありません）"
     },
     "GOLD_FUT": {
-      "value": 3711.2,
-      "day": "2026-12-03",
+      "value": 3675.8,
+      "day": "2026-12-04",
       "sourceUrl": "https://finance.yahoo.com/quote/GC=F/",
       "quality": "参考日次データ（リアルタイムではありません）"
     }
