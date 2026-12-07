@@ -1613,5 +1613,30 @@
       "storm": 0,
       "unknown": 6
     }
+  },
+  {
+    "at": "2026-12-07T04:22:14.943370+00:00",
+    "kind": "自動更新",
+    "changes": [
+      {
+        "symbol": "1321",
+        "from": "partly",
+        "to": "neutral",
+        "reason": "20営業日騰落 +3.4%・ベンチマーク差 -2.3pt"
+      }
+    ],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 0,
+      "partly": 4,
+      "neutral": 13,
+      "rainy": 0,
+      "storm": 0,
+      "unknown": 6
+    }
   }
 ]
