@@ -1780,5 +1780,30 @@
       "storm": 0,
       "unknown": 6
     }
+  },
+  {
+    "at": "2026-12-10T01:41:53.839861+00:00",
+    "kind": "自動更新",
+    "changes": [
+      {
+        "symbol": "XLB",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -3.4%・ベンチマーク差 +0.3pt"
+      }
+    ],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 0,
+      "partly": 1,
+      "neutral": 11,
+      "rainy": 5,
+      "storm": 0,
+      "unknown": 6
+    }
   }
 ]
