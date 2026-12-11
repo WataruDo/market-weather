@@ -1854,5 +1854,66 @@
       "storm": 0,
       "unknown": 6
     }
+  },
+  {
+    "at": "2026-12-11T04:38:57.783813+00:00",
+    "kind": "自動更新",
+    "changes": [
+      {
+        "symbol": "IWM",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -6.7%・ベンチマーク差 +0.7pt"
+      },
+      {
+        "symbol": "1321",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -5.5%・ベンチマーク差 -2.0pt"
+      },
+      {
+        "symbol": "XLI",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -5.0%・ベンチマーク差 +2.4pt"
+      },
+      {
+        "symbol": "XLK",
+        "from": "rainy",
+        "to": "storm",
+        "reason": "20営業日騰落 -11.6%・ベンチマーク差 -4.2pt"
+      },
+      {
+        "symbol": "XLC",
+        "from": "partly",
+        "to": "neutral",
+        "reason": "20営業日騰落 +0.9%・ベンチマーク差 +8.3pt"
+      },
+      {
+        "symbol": "XLB",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -6.2%・ベンチマーク差 +1.2pt"
+      },
+      {
+        "symbol": "XLRE",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -2.7%・ベンチマーク差 +4.7pt"
+      }
+    ],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 0,
+      "partly": 0,
+      "neutral": 7,
+      "rainy": 9,
+      "storm": 1,
+      "unknown": 6
+    }
   }
 ]
