@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "demo": false,
-  "generatedAt": "2026-12-15T08:53:40.671213+00:00",
+  "generatedAt": "2026-12-15T12:02:47.994163+00:00",
   "marketSession": "通常市場日足／ファンド基準価額は未接続",
   "source": "Yahoo Finance（非公式の日次データ）",
   "note": "ChatGPT配信とは別の自動テクニカル分類。時間外・PTS・決算分析・投信分配込み総収益は含まれません。",
@@ -359,8 +359,7 @@
         "volumeRatio": 0.5069,
         "volatility": 25.7882
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "1321": {
       "signal": "rainy",
@@ -643,8 +642,7 @@
         "volumeRatio": 1.1368,
         "volatility": 18.2729
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "XLI": {
       "signal": "rainy",
@@ -1141,8 +1139,7 @@
         "volumeRatio": 0.8833,
         "volatility": 28.2323
       },
-      "confidence": "medium",
-      "previousSignal": "sunny"
+      "confidence": "medium"
     },
     "XLB": {
       "signal": "rainy",
@@ -1415,7 +1412,7 @@
   },
   "macro": {
     "USDJPY": {
-      "value": 161.826,
+      "value": 161.951,
       "day": "2026-12-15",
       "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
       "quality": "参考日次データ（リアルタイムではありません）"
@@ -1427,32 +1424,13 @@
       "quality": "参考日次データ（リアルタイムではありません）"
     },
     "GOLD_FUT": {
-      "value": 3723.5,
+      "value": 3717.8,
       "day": "2026-12-15",
       "sourceUrl": "https://finance.yahoo.com/quote/GC=F/",
       "quality": "参考日次データ（リアルタイムではありません）"
     }
   },
-  "changes": [
-    {
-      "symbol": "1306",
-      "from": "neutral",
-      "to": "rainy",
-      "reason": "20営業日騰落 -3.0%・ベンチマーク差 +0.0pt"
-    },
-    {
-      "symbol": "XLF",
-      "from": "neutral",
-      "to": "rainy",
-      "reason": "20営業日騰落 -8.6%・ベンチマーク差 -1.0pt"
-    },
-    {
-      "symbol": "XLC",
-      "from": "sunny",
-      "to": "neutral",
-      "reason": "20営業日騰落 +0.1%・ベンチマーク差 +7.7pt"
-    }
-  ],
+  "changes": [],
   "coverage": {
     "validPrices": 19,
     "total": 23,
