@@ -2044,5 +2044,42 @@
       "storm": 0,
       "unknown": 6
     }
+  },
+  {
+    "at": "2026-12-16T05:11:03.517639+00:00",
+    "kind": "自動更新",
+    "changes": [
+      {
+        "symbol": "1321",
+        "from": "rainy",
+        "to": "neutral",
+        "reason": "20営業日騰落 -1.2%・ベンチマーク差 +1.1pt"
+      },
+      {
+        "symbol": "XLE",
+        "from": "rainy",
+        "to": "storm",
+        "reason": "20営業日騰落 -10.3%・ベンチマーク差 -2.7pt"
+      },
+      {
+        "symbol": "XLU",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -4.3%・ベンチマーク差 +3.3pt"
+      }
+    ],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 0,
+      "partly": 0,
+      "neutral": 7,
+      "rainy": 9,
+      "storm": 1,
+      "unknown": 6
+    }
   }
 ]
