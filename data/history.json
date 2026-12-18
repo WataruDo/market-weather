@@ -2365,5 +2365,36 @@
       "storm": 0,
       "unknown": 6
     }
+  },
+  {
+    "at": "2026-12-18T02:32:01.570272+00:00",
+    "kind": "自動更新",
+    "changes": [
+      {
+        "symbol": "XLC",
+        "from": "sunny",
+        "to": "partly",
+        "reason": "20営業日騰落 +3.4%・ベンチマーク差 +4.9pt"
+      },
+      {
+        "symbol": "XLRE",
+        "from": "partly",
+        "to": "neutral",
+        "reason": "20営業日騰落 +0.4%・ベンチマーク差 +1.9pt"
+      }
+    ],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 0,
+      "partly": 2,
+      "neutral": 10,
+      "rainy": 5,
+      "storm": 0,
+      "unknown": 6
+    }
   }
 ]
