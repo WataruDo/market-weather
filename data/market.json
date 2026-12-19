@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "demo": false,
-  "generatedAt": "2026-12-19T05:21:50.455719+00:00",
+  "generatedAt": "2026-12-19T12:21:23.897526+00:00",
   "marketSession": "通常市場日足／ファンド基準価額は未接続",
   "source": "Yahoo Finance（非公式の日次データ）",
   "note": "ChatGPT配信とは別の自動テクニカル分類。時間外・PTS・決算分析・投信分配込み総収益は含まれません。",
@@ -146,8 +146,7 @@
         "volumeRatio": 1.1506,
         "volatility": 44.3098
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "IWM": {
       "signal": "neutral",
@@ -714,8 +713,7 @@
         "volumeRatio": 1.1568,
         "volatility": 29.2786
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "XLK": {
       "signal": "partly",
@@ -786,8 +784,7 @@
         "volumeRatio": 0.96,
         "volatility": 57.6117
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "XLE": {
       "signal": "rainy",
@@ -1071,8 +1068,7 @@
         "volumeRatio": 1.4126,
         "volatility": 25.8163
       },
-      "confidence": "medium",
-      "previousSignal": "rainy"
+      "confidence": "medium"
     },
     "XLC": {
       "signal": "partly",
@@ -1143,8 +1139,7 @@
         "volumeRatio": 0.9706,
         "volatility": 26.8715
       },
-      "confidence": "medium",
-      "previousSignal": "sunny"
+      "confidence": "medium"
     },
     "XLB": {
       "signal": "rainy",
@@ -1435,38 +1430,7 @@
       "quality": "参考日次データ（リアルタイムではありません）"
     }
   },
-  "changes": [
-    {
-      "symbol": "QQQ",
-      "from": "neutral",
-      "to": "partly",
-      "reason": "20営業日騰落 +5.1%・ベンチマーク差 +3.2pt"
-    },
-    {
-      "symbol": "XLI",
-      "from": "neutral",
-      "to": "partly",
-      "reason": "20営業日騰落 +2.9%・ベンチマーク差 +0.9pt"
-    },
-    {
-      "symbol": "XLK",
-      "from": "neutral",
-      "to": "partly",
-      "reason": "20営業日騰落 +4.7%・ベンチマーク差 +2.8pt"
-    },
-    {
-      "symbol": "XLY",
-      "from": "rainy",
-      "to": "neutral",
-      "reason": "20営業日騰落 +1.5%・ベンチマーク差 -0.4pt"
-    },
-    {
-      "symbol": "XLC",
-      "from": "sunny",
-      "to": "partly",
-      "reason": "20営業日騰落 +10.9%・ベンチマーク差 +9.0pt"
-    }
-  ],
+  "changes": [],
   "coverage": {
     "validPrices": 19,
     "total": 23,
