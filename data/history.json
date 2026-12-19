@@ -2549,5 +2549,60 @@
       "storm": 0,
       "unknown": 6
     }
+  },
+  {
+    "at": "2026-12-19T02:23:16.563166+00:00",
+    "kind": "自動更新",
+    "changes": [
+      {
+        "symbol": "QQQ",
+        "from": "partly",
+        "to": "neutral",
+        "reason": "20営業日騰落 +1.2%・ベンチマーク差 +2.7pt"
+      },
+      {
+        "symbol": "XLI",
+        "from": "partly",
+        "to": "neutral",
+        "reason": "20営業日騰落 -0.6%・ベンチマーク差 +0.9pt"
+      },
+      {
+        "symbol": "XLK",
+        "from": "partly",
+        "to": "neutral",
+        "reason": "20営業日騰落 +1.0%・ベンチマーク差 +2.5pt"
+      },
+      {
+        "symbol": "XLY",
+        "from": "neutral",
+        "to": "rainy",
+        "reason": "20営業日騰落 -3.2%・ベンチマーク差 -1.7pt"
+      },
+      {
+        "symbol": "XLC",
+        "from": "partly",
+        "to": "sunny",
+        "reason": "20営業日騰落 +5.2%・ベンチマーク差 +6.8pt"
+      },
+      {
+        "symbol": "XLRE",
+        "from": "sunny",
+        "to": "partly",
+        "reason": "20営業日騰落 +1.4%・ベンチマーク差 +2.9pt"
+      }
+    ],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 1,
+      "partly": 2,
+      "neutral": 9,
+      "rainy": 5,
+      "storm": 0,
+      "unknown": 6
+    }
   }
 ]
