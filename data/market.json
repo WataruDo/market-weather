@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "demo": false,
-  "generatedAt": "2026-12-25T10:41:54.406629+00:00",
+  "generatedAt": "2026-12-25T17:54:39.518941+00:00",
   "marketSession": "通常市場日足／ファンド基準価額は未接続",
   "source": "Yahoo Finance（非公式の日次データ）",
   "note": "ChatGPT配信とは別の自動テクニカル分類。時間外・PTS・決算分析・投信分配込み総収益は含まれません。",
@@ -292,18 +292,19 @@
     },
     "1306": {
       "signal": "neutral",
-      "price": 411.2,
-      "changePct": -0.4117,
-      "day": "2026-12-25",
+      "price": 412.9,
+      "changePct": 0.8303,
+      "day": "2026-12-24",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/1306.T/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +4.2%・ベンチマーク差 +0.0pt",
-        "終値は20日線の上、出来高倍率 0.30倍"
+        "20営業日騰落 +4.6%・ベンチマーク差 +0.0pt",
+        "終値は20日線の上、出来高倍率 0.75倍"
       ],
       "history": [
+        421.8,
         425.6,
         420.6,
         416.3,
@@ -347,34 +348,34 @@
         404.3,
         412.3,
         409.5,
-        412.9,
-        411.2
+        412.9
       ],
       "indicators": {
-        "sma5": 410.04,
-        "sma20": 406.945,
-        "sma50": 410.122,
+        "sma5": 407.94,
+        "sma20": 406.115,
+        "sma50": 410.548,
         "rs20": 0.0,
-        "return20": 4.2068,
-        "volumeRatio": 0.303,
-        "volatility": 21.4981
+        "return20": 4.6111,
+        "volumeRatio": 0.7477,
+        "volatility": 21.3922
       },
       "confidence": "medium"
     },
     "1321": {
-      "signal": "neutral",
-      "price": 627.6,
-      "changePct": -0.7276,
-      "day": "2026-12-25",
+      "signal": "partly",
+      "price": 632.2,
+      "changePct": 0.8133,
+      "day": "2026-12-24",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/1321.T/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +4.8%・ベンチマーク差 +0.6pt",
-        "終値は20日線の上、出来高倍率 0.44倍"
+        "20営業日騰落 +6.3%・ベンチマーク差 +1.6pt",
+        "終値は20日線の上、出来高倍率 0.83倍"
       ],
       "history": [
+        668.2,
         673.4,
         657.0,
         653.1,
@@ -418,19 +419,19 @@
         628.8,
         636.0,
         627.1,
-        632.2,
-        627.6
+        632.2
       ],
       "indicators": {
-        "sma5": 630.34,
-        "sma20": 622.205,
-        "sma50": 633.902,
-        "rs20": 0.5853,
-        "return20": 4.7921,
-        "volumeRatio": 0.4428,
-        "volatility": 26.1925
+        "sma5": 629.14,
+        "sma20": 620.77,
+        "sma50": 635.472,
+        "rs20": 1.641,
+        "return20": 6.2521,
+        "volumeRatio": 0.8343,
+        "volatility": 25.9689
       },
-      "confidence": "medium"
+      "confidence": "medium",
+      "previousSignal": "neutral"
     },
     "GLD": {
       "signal": "unknown",
@@ -1430,7 +1431,14 @@
       "quality": "参考日次データ（リアルタイムではありません）"
     }
   },
-  "changes": [],
+  "changes": [
+    {
+      "symbol": "1321",
+      "from": "neutral",
+      "to": "partly",
+      "reason": "20営業日騰落 +6.3%・ベンチマーク差 +1.6pt"
+    }
+  ],
   "coverage": {
     "validPrices": 19,
     "total": 23,
