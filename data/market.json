@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "demo": false,
-  "generatedAt": "2026-12-28T21:40:16.095806+00:00",
+  "generatedAt": "2026-12-28T22:34:53.351408+00:00",
   "marketSession": "通常市場日足／ファンド基準価額は未接続",
   "source": "Yahoo Finance（非公式の日次データ）",
   "note": "ChatGPT配信とは別の自動テクニカル分類。時間外・PTS・決算分析・投信分配込み総収益は含まれません。",
@@ -72,7 +72,7 @@
         "sma50": 737.9456,
         "rs20": 0.0,
         "return20": 1.7393,
-        "volumeRatio": 0.7161,
+        "volumeRatio": 0.7177,
         "volatility": 20.5559
       },
       "confidence": "medium"
@@ -143,7 +143,7 @@
         "sma50": 671.8554,
         "rs20": 2.6946,
         "return20": 4.4339,
-        "volumeRatio": 0.619,
+        "volumeRatio": 0.6208,
         "volatility": 28.0626
       },
       "confidence": "medium"
@@ -214,7 +214,7 @@
         "sma50": 272.1954,
         "rs20": -3.7468,
         "return20": -2.0075,
-        "volumeRatio": 0.5593,
+        "volumeRatio": 0.5608,
         "volatility": 17.855
       },
       "confidence": "medium"
@@ -285,11 +285,10 @@
         "sma50": 474.8592,
         "rs20": 1.2184,
         "return20": 2.9577,
-        "volumeRatio": 0.6865,
+        "volumeRatio": 0.6877,
         "volatility": 59.8648
       },
-      "confidence": "medium",
-      "previousSignal": "partly"
+      "confidence": "medium"
     },
     "1306": {
       "signal": "neutral",
@@ -360,8 +359,7 @@
         "volumeRatio": 1.3798,
         "volatility": 19.6785
       },
-      "confidence": "medium",
-      "previousSignal": "partly"
+      "confidence": "medium"
     },
     "1321": {
       "signal": "neutral",
@@ -499,7 +497,7 @@
         "sma50": 350.5938,
         "rs20": -3.3482,
         "return20": -1.6089,
-        "volumeRatio": 0.6902,
+        "volumeRatio": 0.6934,
         "volatility": 24.1121
       },
       "confidence": "unknown"
@@ -570,7 +568,7 @@
         "sma50": 182.1094,
         "rs20": -2.8902,
         "return20": -1.1508,
-        "volumeRatio": 0.4689,
+        "volumeRatio": 0.4691,
         "volatility": 15.5635
       },
       "confidence": "medium"
@@ -641,7 +639,7 @@
         "sma50": 56.248,
         "rs20": -3.4223,
         "return20": -1.683,
-        "volumeRatio": 0.4747,
+        "volumeRatio": 0.4748,
         "volatility": 16.9933
       },
       "confidence": "medium"
@@ -715,8 +713,7 @@
         "volumeRatio": 0.5203,
         "volatility": 22.7709
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "XLK": {
       "signal": "partly",
@@ -784,7 +781,7 @@
         "sma50": 168.6266,
         "rs20": 2.9094,
         "return20": 4.6487,
-        "volumeRatio": 0.5175,
+        "volumeRatio": 0.5179,
         "volatility": 37.378
       },
       "confidence": "medium"
@@ -855,7 +852,7 @@
         "sma50": 63.332,
         "rs20": -0.0438,
         "return20": 1.6956,
-        "volumeRatio": 0.587,
+        "volumeRatio": 0.5882,
         "volatility": 27.0354
       },
       "confidence": "medium"
@@ -926,7 +923,7 @@
         "sma50": 43.202,
         "rs20": -1.1487,
         "return20": 0.5907,
-        "volumeRatio": 0.4466,
+        "volumeRatio": 0.4473,
         "volatility": 16.5137
       },
       "confidence": "medium"
@@ -1068,7 +1065,7 @@
         "sma50": 117.3146,
         "rs20": -2.7274,
         "return20": -0.9881,
-        "volumeRatio": 0.6314,
+        "volumeRatio": 0.6324,
         "volatility": 16.9481
       },
       "confidence": "medium"
@@ -1210,11 +1207,10 @@
         "sma50": 51.0548,
         "rs20": -5.3217,
         "return20": -3.5823,
-        "volumeRatio": 0.5569,
+        "volumeRatio": 0.5572,
         "volatility": 21.416
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "XLRE": {
       "signal": "partly",
@@ -1352,7 +1348,7 @@
         "sma50": 55.4626,
         "rs20": -0.1896,
         "return20": 4.2444,
-        "volumeRatio": 0.962,
+        "volumeRatio": 0.9687,
         "volatility": 22.5973
       },
       "confidence": "unknown"
@@ -1416,7 +1412,7 @@
   },
   "macro": {
     "USDJPY": {
-      "value": 162.732,
+      "value": 162.633,
       "day": "2026-12-28",
       "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
       "quality": "参考日次データ（リアルタイムではありません）"
@@ -1428,38 +1424,13 @@
       "quality": "参考日次データ（リアルタイムではありません）"
     },
     "GOLD_FUT": {
-      "value": 3607.1001,
+      "value": 3607.0,
       "day": "2026-12-28",
       "sourceUrl": "https://finance.yahoo.com/quote/GC=F/",
       "quality": "参考日次データ（リアルタイムではありません）"
     }
   },
-  "changes": [
-    {
-      "symbol": "SMH",
-      "from": "partly",
-      "to": "neutral",
-      "reason": "20営業日騰落 +3.0%・ベンチマーク差 +1.2pt"
-    },
-    {
-      "symbol": "1306",
-      "from": "partly",
-      "to": "neutral",
-      "reason": "20営業日騰落 +1.1%・ベンチマーク差 +0.0pt"
-    },
-    {
-      "symbol": "XLI",
-      "from": "neutral",
-      "to": "partly",
-      "reason": "20営業日騰落 +2.8%・ベンチマーク差 +1.1pt"
-    },
-    {
-      "symbol": "XLB",
-      "from": "neutral",
-      "to": "rainy",
-      "reason": "20営業日騰落 -3.6%・ベンチマーク差 -5.3pt"
-    }
-  ],
+  "changes": [],
   "coverage": {
     "validPrices": 19,
     "total": 23,
