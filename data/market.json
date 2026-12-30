@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
   "demo": false,
-  "generatedAt": "2026-12-30T17:05:06.597602+00:00",
+  "generatedAt": "2026-12-30T18:40:55.454409+00:00",
   "marketSession": "通常市場日足／ファンド基準価額は未接続",
   "source": "Yahoo Finance（非公式の日次データ）",
   "note": "ChatGPT配信とは別の自動テクニカル分類。時間外・PTS・決算分析・投信分配込み総収益は含まれません。",
   "assets": {
     "SPY": {
       "signal": "neutral",
-      "price": 731.53,
-      "changePct": -0.6438,
+      "price": 730.0,
+      "changePct": -0.8516,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/SPY/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -0.7%・ベンチマーク差 +0.0pt",
-        "終値は20日線の上、出来高倍率 0.23倍"
+        "20営業日騰落 -0.9%・ベンチマーク差 +0.0pt",
+        "終値は20日線の上、出来高倍率 0.38倍"
       ],
       "history": [
         769.66,
@@ -64,31 +64,31 @@
         740.23,
         738.58,
         736.27,
-        731.53
+        730.0
       ],
       "indicators": {
-        "sma5": 736.21,
-        "sma20": 722.7535,
-        "sma50": 736.707,
+        "sma5": 735.904,
+        "sma20": 722.677,
+        "sma50": 736.6764,
         "rs20": 0.0,
-        "return20": -0.6948,
-        "volumeRatio": 0.2326,
-        "volatility": 20.4189
+        "return20": -0.9025,
+        "volumeRatio": 0.3777,
+        "volatility": 20.5152
       },
       "confidence": "medium"
     },
     "QQQ": {
       "signal": "neutral",
-      "price": 670.945,
-      "changePct": -0.5595,
+      "price": 669.175,
+      "changePct": -0.8218,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/QQQ/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +0.3%・ベンチマーク差 +1.0pt",
-        "終値は20日線の上、出来高倍率 0.24倍"
+        "20営業日騰落 +0.0%・ベンチマーク差 +1.0pt",
+        "終値は20日線の上、出来高倍率 0.36倍"
       ],
       "history": [
         721.25,
@@ -135,32 +135,31 @@
         680.84,
         678.67,
         674.72,
-        670.945
+        669.175
       ],
       "indicators": {
-        "sma5": 676.487,
-        "sma20": 659.2877,
-        "sma50": 670.2055,
-        "rs20": 1.0091,
-        "return20": 0.3143,
-        "volumeRatio": 0.2411,
-        "volatility": 27.4058
+        "sma5": 676.133,
+        "sma20": 659.1992,
+        "sma50": 670.1701,
+        "rs20": 0.9522,
+        "return20": 0.0497,
+        "volumeRatio": 0.3636,
+        "volatility": 27.4963
       },
-      "confidence": "medium",
-      "previousSignal": "partly"
+      "confidence": "medium"
     },
     "IWM": {
       "signal": "rainy",
-      "price": 262.55,
-      "changePct": -1.5117,
+      "price": 262.515,
+      "changePct": -1.5249,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/IWM/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -4.3%・ベンチマーク差 -3.6pt",
-        "終値は20日線の下、出来高倍率 0.33倍"
+        "20営業日騰落 -4.3%・ベンチマーク差 -3.4pt",
+        "終値は20日線の下、出来高倍率 0.45倍"
       ],
       "history": [
         280.18,
@@ -207,31 +206,31 @@
         268.07,
         267.21,
         266.58,
-        262.55
+        262.515
       ],
       "indicators": {
-        "sma5": 266.236,
-        "sma20": 267.167,
-        "sma50": 271.9436,
-        "rs20": -3.6262,
-        "return20": -4.321,
-        "volumeRatio": 0.3301,
-        "volatility": 18.2615
+        "sma5": 266.229,
+        "sma20": 267.1652,
+        "sma50": 271.9429,
+        "rs20": -3.4312,
+        "return20": -4.3337,
+        "volumeRatio": 0.4526,
+        "volatility": 18.2739
       },
       "confidence": "medium"
     },
     "SMH": {
       "signal": "rainy",
-      "price": 438.64,
-      "changePct": -1.2139,
+      "price": 437.77,
+      "changePct": -1.4098,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/SMH/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -5.8%・ベンチマーク差 -5.1pt",
-        "終値は20日線の下、出来高倍率 0.24倍"
+        "20営業日騰落 -6.0%・ベンチマーク差 -5.1pt",
+        "終値は20日線の下、出来高倍率 0.33倍"
       ],
       "history": [
         557.98,
@@ -278,19 +277,18 @@
         448.65,
         451.88,
         444.03,
-        438.64
+        437.77
       ],
       "indicators": {
-        "sma5": 446.976,
-        "sma20": 441.4095,
-        "sma50": 470.7476,
-        "rs20": -5.1202,
-        "return20": -5.815,
-        "volumeRatio": 0.2444,
-        "volatility": 58.0572
+        "sma5": 446.802,
+        "sma20": 441.366,
+        "sma50": 470.7302,
+        "rs20": -5.0993,
+        "return20": -6.0018,
+        "volumeRatio": 0.3303,
+        "volatility": 58.1052
       },
-      "confidence": "medium",
-      "previousSignal": "neutral"
+      "confidence": "medium"
     },
     "1306": {
       "signal": "neutral",
@@ -436,8 +434,8 @@
     },
     "GLD": {
       "signal": "unknown",
-      "price": 322.045,
-      "changePct": -0.677,
+      "price": 322.5301,
+      "changePct": -0.5274,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
@@ -491,31 +489,31 @@
         332.44,
         329.02,
         324.24,
-        322.045
+        322.5301
       ],
       "indicators": {
-        "sma5": 327.811,
-        "sma20": 336.5277,
-        "sma50": 348.2855,
-        "rs20": -1.8988,
-        "return20": -2.5936,
-        "volumeRatio": 0.3831,
-        "volatility": 24.5792
+        "sma5": 327.908,
+        "sma20": 336.552,
+        "sma50": 348.2952,
+        "rs20": -1.5444,
+        "return20": -2.4469,
+        "volumeRatio": 0.4876,
+        "volatility": 24.54
       },
       "confidence": "unknown"
     },
     "XLV": {
       "signal": "neutral",
-      "price": 181.135,
-      "changePct": -0.3164,
+      "price": 181.08,
+      "changePct": -0.3467,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLV/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +0.6%・ベンチマーク差 +1.3pt",
-        "終値は20日線の上、出来高倍率 0.34倍"
+        "20営業日騰落 +0.6%・ベンチマーク差 +1.5pt",
+        "終値は20日線の上、出来高倍率 0.45倍"
       ],
       "history": [
         179.18,
@@ -562,31 +560,31 @@
         181.48,
         181.35,
         181.71,
-        181.135
+        181.08
       ],
       "indicators": {
-        "sma5": 181.087,
-        "sma20": 180.6797,
-        "sma50": 182.3191,
-        "rs20": 1.289,
-        "return20": 0.5942,
-        "volumeRatio": 0.3371,
-        "volatility": 14.7136
+        "sma5": 181.076,
+        "sma20": 180.677,
+        "sma50": 182.318,
+        "rs20": 1.4662,
+        "return20": 0.5637,
+        "volumeRatio": 0.447,
+        "volatility": 14.7235
       },
       "confidence": "medium"
     },
     "XLF": {
       "signal": "neutral",
-      "price": 55.605,
-      "changePct": -0.6521,
+      "price": 55.56,
+      "changePct": -0.7325,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLF/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -1.8%・ベンチマーク差 -1.1pt",
-        "終値は20日線の上、出来高倍率 0.15倍"
+        "20営業日騰落 -1.9%・ベンチマーク差 -1.0pt",
+        "終値は20日線の上、出来高倍率 0.21倍"
       ],
       "history": [
         55.88,
@@ -633,31 +631,31 @@
         56.1,
         55.98,
         55.97,
-        55.605
+        55.56
       ],
       "indicators": {
-        "sma5": 55.835,
-        "sma20": 55.3117,
-        "sma50": 56.2679,
-        "rs20": -1.097,
-        "return20": -1.7918,
-        "volumeRatio": 0.1515,
-        "volatility": 17.0507
+        "sma5": 55.826,
+        "sma20": 55.3095,
+        "sma50": 56.267,
+        "rs20": -0.9688,
+        "return20": -1.8713,
+        "volumeRatio": 0.2064,
+        "volatility": 17.0885
       },
       "confidence": "medium"
     },
     "XLI": {
       "signal": "neutral",
-      "price": 167.89,
-      "changePct": -0.7332,
+      "price": 167.77,
+      "changePct": -0.8041,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLI/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -0.9%・ベンチマーク差 -0.2pt",
-        "終値は20日線の上、出来高倍率 0.24倍"
+        "20営業日騰落 -1.0%・ベンチマーク差 -0.1pt",
+        "終値は20日線の上、出来高倍率 0.32倍"
       ],
       "history": [
         167.92,
@@ -704,31 +702,31 @@
         169.66,
         169.66,
         169.13,
-        167.89
+        167.77
       ],
       "indicators": {
-        "sma5": 168.982,
-        "sma20": 166.563,
-        "sma50": 166.4684,
-        "rs20": -0.2327,
-        "return20": -0.9275,
-        "volumeRatio": 0.244,
-        "volatility": 21.8685
+        "sma5": 168.958,
+        "sma20": 166.557,
+        "sma50": 166.466,
+        "rs20": -0.0958,
+        "return20": -0.9983,
+        "volumeRatio": 0.3233,
+        "volatility": 21.8999
       },
       "confidence": "medium"
     },
     "XLK": {
       "signal": "neutral",
-      "price": 165.835,
-      "changePct": -0.2796,
+      "price": 165.24,
+      "changePct": -0.6374,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLK/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +0.3%・ベンチマーク差 +1.0pt",
-        "終値は20日線の上、出来高倍率 0.22倍"
+        "20営業日騰落 -0.0%・ベンチマーク差 +0.9pt",
+        "終値は20日線の上、出来高倍率 0.32倍"
       ],
       "history": [
         189.49,
@@ -775,32 +773,31 @@
         167.56,
         167.34,
         166.3,
-        165.835
+        165.24
       ],
       "indicators": {
-        "sma5": 166.769,
-        "sma20": 162.1272,
-        "sma50": 167.8807,
-        "rs20": 1.0257,
-        "return20": 0.3309,
-        "volumeRatio": 0.2228,
-        "volatility": 36.5514
+        "sma5": 166.65,
+        "sma20": 162.0975,
+        "sma50": 167.8688,
+        "rs20": 0.8734,
+        "return20": -0.0291,
+        "volumeRatio": 0.3242,
+        "volatility": 36.6151
       },
-      "confidence": "medium",
-      "previousSignal": "partly"
+      "confidence": "medium"
     },
     "XLE": {
       "signal": "neutral",
-      "price": 62.685,
-      "changePct": -0.6734,
+      "price": 62.675,
+      "changePct": -0.6893,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLE/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +0.0%・ベンチマーク差 +0.7pt",
-        "終値は20日線の上、出来高倍率 0.28倍"
+        "20営業日騰落 +0.0%・ベンチマーク差 +0.9pt",
+        "終値は20日線の上、出来高倍率 0.34倍"
       ],
       "history": [
         68.21,
@@ -847,31 +844,31 @@
         62.08,
         62.3,
         63.11,
-        62.685
+        62.675
       ],
       "indicators": {
-        "sma5": 62.343,
-        "sma20": 61.1423,
-        "sma50": 63.1271,
-        "rs20": 0.7158,
-        "return20": 0.021,
-        "volumeRatio": 0.2839,
-        "volatility": 26.9324
+        "sma5": 62.341,
+        "sma20": 61.1417,
+        "sma50": 63.1269,
+        "rs20": 0.9075,
+        "return20": 0.005,
+        "volumeRatio": 0.3428,
+        "volatility": 26.9379
       },
       "confidence": "medium"
     },
     "XLU": {
       "signal": "neutral",
-      "price": 43.105,
-      "changePct": -1.1126,
+      "price": 43.0701,
+      "changePct": -1.1927,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLU/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -1.0%・ベンチマーク差 -0.3pt",
-        "終値は20日線の下、出来高倍率 0.23倍"
+        "20営業日騰落 -1.1%・ベンチマーク差 -0.2pt",
+        "終値は20日線の下、出来高倍率 0.30倍"
       ],
       "history": [
         42.85,
@@ -918,31 +915,31 @@
         43.69,
         43.63,
         43.59,
-        43.105
+        43.0701
       ],
       "indicators": {
-        "sma5": 43.473,
-        "sma20": 43.2418,
-        "sma50": 43.2645,
-        "rs20": -0.2872,
-        "return20": -0.982,
-        "volumeRatio": 0.2292,
-        "volatility": 16.7159
+        "sma5": 43.466,
+        "sma20": 43.24,
+        "sma50": 43.2638,
+        "rs20": -0.1597,
+        "return20": -1.0622,
+        "volumeRatio": 0.3016,
+        "volatility": 16.7861
       },
       "confidence": "medium"
     },
     "XLP": {
       "signal": "neutral",
-      "price": 88.54,
-      "changePct": -0.7844,
+      "price": 88.295,
+      "changePct": -1.0589,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLP/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -1.2%・ベンチマーク差 -0.5pt",
-        "終値は20日線の下、出来高倍率 0.20倍"
+        "20営業日騰落 -1.5%・ベンチマーク差 -0.6pt",
+        "終値は20日線の下、出来高倍率 0.26倍"
       ],
       "history": [
         87.15,
@@ -989,31 +986,31 @@
         89.01,
         89.29,
         89.24,
-        88.54
+        88.295
       ],
       "indicators": {
-        "sma5": 88.89,
-        "sma20": 89.625,
-        "sma50": 89.9904,
-        "rs20": -0.505,
-        "return20": -1.1998,
-        "volumeRatio": 0.1967,
-        "volatility": 13.2538
+        "sma5": 88.841,
+        "sma20": 89.6128,
+        "sma50": 89.9855,
+        "rs20": -0.5707,
+        "return20": -1.4732,
+        "volumeRatio": 0.2567,
+        "volatility": 13.4874
       },
       "confidence": "medium"
     },
     "XLY": {
       "signal": "neutral",
-      "price": 117.82,
-      "changePct": -0.5067,
+      "price": 117.585,
+      "changePct": -0.7051,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLY/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -2.7%・ベンチマーク差 -2.0pt",
-        "終値は20日線の上、出来高倍率 0.24倍"
+        "20営業日騰落 -2.9%・ベンチマーク差 -2.0pt",
+        "終値は20日線の上、出来高倍率 0.33倍"
       ],
       "history": [
         115.45,
@@ -1060,31 +1057,31 @@
         119.01,
         118.51,
         118.42,
-        117.82
+        117.585
       ],
       "indicators": {
-        "sma5": 118.43,
-        "sma20": 117.308,
-        "sma50": 117.501,
-        "rs20": -2.0373,
-        "return20": -2.7321,
-        "volumeRatio": 0.2374,
-        "volatility": 16.5556
+        "sma5": 118.383,
+        "sma20": 117.2963,
+        "sma50": 117.4963,
+        "rs20": -2.0236,
+        "return20": -2.9261,
+        "volumeRatio": 0.3299,
+        "volatility": 16.6298
       },
       "confidence": "medium"
     },
     "XLC": {
       "signal": "partly",
-      "price": 114.71,
-      "changePct": -1.1291,
+      "price": 114.48,
+      "changePct": -1.3274,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLC/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +3.8%・ベンチマーク差 +4.5pt",
-        "終値は20日線の上、出来高倍率 0.37倍"
+        "20営業日騰落 +3.6%・ベンチマーク差 +4.5pt",
+        "終値は20日線の上、出来高倍率 0.56倍"
       ],
       "history": [
         103.58,
@@ -1131,31 +1128,31 @@
         118.03,
         117.0,
         116.02,
-        114.71
+        114.48
       ],
       "indicators": {
-        "sma5": 116.476,
-        "sma20": 112.2685,
-        "sma50": 108.1282,
-        "rs20": 4.4756,
-        "return20": 3.7808,
-        "volumeRatio": 0.373,
-        "volatility": 21.9259
+        "sma5": 116.43,
+        "sma20": 112.257,
+        "sma50": 108.1236,
+        "rs20": 4.4752,
+        "return20": 3.5727,
+        "volumeRatio": 0.5615,
+        "volatility": 22.0952
       },
       "confidence": "medium"
     },
     "XLB": {
       "signal": "rainy",
-      "price": 49.395,
-      "changePct": -1.1705,
+      "price": 49.341,
+      "changePct": -1.2785,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLB/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 -3.7%・ベンチマーク差 -3.0pt",
-        "終値は20日線の下、出来高倍率 0.30倍"
+        "20営業日騰落 -3.8%・ベンチマーク差 -2.9pt",
+        "終値は20日線の下、出来高倍率 0.36倍"
       ],
       "history": [
         51.78,
@@ -1202,31 +1199,31 @@
         49.73,
         49.87,
         49.98,
-        49.395
+        49.341
       ],
       "indicators": {
-        "sma5": 49.657,
-        "sma20": 49.9542,
-        "sma50": 51.0049,
-        "rs20": -2.9746,
-        "return20": -3.6694,
-        "volumeRatio": 0.2972,
-        "volatility": 21.712
+        "sma5": 49.6462,
+        "sma20": 49.9515,
+        "sma50": 51.0038,
+        "rs20": -2.8722,
+        "return20": -3.7748,
+        "volumeRatio": 0.3619,
+        "volatility": 21.7808
       },
       "confidence": "medium"
     },
     "XLRE": {
       "signal": "partly",
-      "price": 44.505,
-      "changePct": -0.8135,
+      "price": 44.42,
+      "changePct": -1.0029,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
       "sourceUrl": "https://finance.yahoo.com/quote/XLRE/",
       "quality": "通常市場の確定日足（非公式ソース）",
       "reasons": [
-        "20営業日騰落 +3.2%・ベンチマーク差 +3.9pt",
-        "終値は20日線の上、出来高倍率 0.38倍"
+        "20営業日騰落 +3.0%・ベンチマーク差 +3.9pt",
+        "終値は20日線の上、出来高倍率 0.47倍"
       ],
       "history": [
         42.44,
@@ -1273,23 +1270,23 @@
         45.17,
         45.18,
         44.87,
-        44.505
+        44.42
       ],
       "indicators": {
-        "sma5": 44.873,
-        "sma20": 44.1652,
-        "sma50": 43.7623,
-        "rs20": 3.8586,
-        "return20": 3.1638,
-        "volumeRatio": 0.3827,
-        "volatility": 11.6939
+        "sma5": 44.856,
+        "sma20": 44.161,
+        "sma50": 43.7606,
+        "rs20": 3.8693,
+        "return20": 2.9668,
+        "volumeRatio": 0.4711,
+        "volatility": 11.9199
       },
       "confidence": "medium"
     },
     "JEPQ": {
       "signal": "unknown",
-      "price": 55.2199,
-      "changePct": -0.3611,
+      "price": 55.135,
+      "changePct": -0.5143,
       "day": "2026-12-30",
       "session": "regular",
       "sourceName": "Yahoo Finance（日次・非公式）",
@@ -1343,16 +1340,16 @@
         55.57,
         55.58,
         55.42,
-        55.2199
+        55.135
       ],
       "indicators": {
-        "sma5": 55.438,
-        "sma20": 54.1095,
-        "sma50": 55.3092,
-        "rs20": 0.6177,
-        "return20": 0.932,
-        "volumeRatio": 0.5826,
-        "volatility": 21.8999
+        "sma5": 55.421,
+        "sma20": 54.1053,
+        "sma50": 55.3075,
+        "rs20": 0.7272,
+        "return20": 0.7768,
+        "volumeRatio": 0.8075,
+        "volatility": 21.9453
       },
       "confidence": "unknown"
     },
@@ -1415,44 +1412,25 @@
   },
   "macro": {
     "USDJPY": {
-      "value": 162.387,
+      "value": 162.361,
       "day": "2026-12-30",
       "sourceUrl": "https://finance.yahoo.com/quote/JPY=X/",
       "quality": "参考日次データ（リアルタイムではありません）"
     },
     "US10Y": {
-      "value": 0.5062,
+      "value": 0.506,
       "day": "2026-12-30",
       "sourceUrl": "https://finance.yahoo.com/quote/^TNX/",
       "quality": "参考日次データ（リアルタイムではありません）"
     },
     "GOLD_FUT": {
-      "value": 3543.7,
+      "value": 3528.6001,
       "day": "2026-12-30",
       "sourceUrl": "https://finance.yahoo.com/quote/GC=F/",
       "quality": "参考日次データ（リアルタイムではありません）"
     }
   },
-  "changes": [
-    {
-      "symbol": "QQQ",
-      "from": "partly",
-      "to": "neutral",
-      "reason": "20営業日騰落 +0.3%・ベンチマーク差 +1.0pt"
-    },
-    {
-      "symbol": "SMH",
-      "from": "neutral",
-      "to": "rainy",
-      "reason": "20営業日騰落 -5.8%・ベンチマーク差 -5.1pt"
-    },
-    {
-      "symbol": "XLK",
-      "from": "partly",
-      "to": "neutral",
-      "reason": "20営業日騰落 +0.3%・ベンチマーク差 +1.0pt"
-    }
-  ],
+  "changes": [],
   "coverage": {
     "validPrices": 19,
     "total": 23,
