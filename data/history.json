@@ -3509,5 +3509,23 @@
       "storm": 1,
       "unknown": 6
     }
+  },
+  {
+    "at": "2027-01-01T23:46:57.383043+00:00",
+    "kind": "自動更新",
+    "changes": [],
+    "coverage": {
+      "validPrices": 19,
+      "total": 23,
+      "rated": 17
+    },
+    "signalCounts": {
+      "sunny": 0,
+      "partly": 1,
+      "neutral": 9,
+      "rainy": 6,
+      "storm": 1,
+      "unknown": 6
+    }
   }
 ]
